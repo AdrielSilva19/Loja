@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miss Enxovais | Cama, Mesa e Banho</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#home" class="logo">
+                    <span class="logo-text">Miss Enxovais</span>
+                </a>
+                <div class="nav-menu">
+                    <a href="#home" class="nav-link">Início</a>
+                    <a href="#categorias" class="nav-link">Categorias</a>
+                    <a href="#produtos" class="nav-link">Produtos</a>
+                    <a href="#sobre" class="nav-link">Sobre</a>
+                    <a href="#contato" class="nav-link">Contato</a>
+                </div>
+                <div class="nav-actions">
+                    <div class="search-box">
+                        <input type="text" id="searchInput" placeholder="Buscar...">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="cart-icon" onclick="toggleCart()">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <p class="hero-tagline">Cama, Mesa e Banho</p>
+            <h1>Conforto e elegância para sua casa</h1>
+            <p class="hero-desc">Roupas de cama, toalhas e artigos para mesa com o melhor em qualidade e design. Sua casa merece o cuidado Miss Enxovais.</p>
+            <a href="#produtos" class="cta-button">Ver coleção</a>
+        </div>
+        <div class="hero-scroll">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Categorias -->
+    <section id="categorias" class="categorias">
+        <div class="container">
+            <h2 class="section-title">Nossas categorias</h2>
+            <div class="category-grid">
+                <a href="#produtos" class="category-card" data-categoria="cama">
+                    <div class="category-icon">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <h3>Cama</h3>
+                    <p>Lençóis, edredons, colchas e mais</p>
+                </a>
+                <a href="#produtos" class="category-card" data-categoria="mesa">
+                    <div class="category-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Mesa</h3>
+                    <p>Toalhas, jogos americanos e runners</p>
+                </a>
+                <a href="#produtos" class="category-card" data-categoria="banho">
+                    <div class="category-icon">
+                        <i class="fas fa-bath"></i>
+                    </div>
+                    <h3>Banho</h3>
+                    <p>Toalhas, roupões e acessórios</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produtos -->
+    <section id="produtos" class="produtos">
+        <div class="container">
+            <div class="produtos-header">
+                <h2 class="section-title">Destaques</h2>
+                <div class="filter-controls">
+                    <button class="filter-btn active" data-filter="todos">Todos</button>
+                    <button class="filter-btn" data-filter="cama">Cama</button>
+                    <button class="filter-btn" data-filter="mesa">Mesa</button>
+                    <button class="filter-btn" data-filter="banho">Banho</button>
+                </div>
+            </div>
+            <div class="produtos-grid" id="produtosGrid">
+                <!-- Produtos carregados via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <h2 class="section-title">Miss Enxovais</h2>
+                    <p class="sobre-desc">Há anos cuidando do conforto da sua casa. Selecionamos tecidos de qualidade e designs que combinam praticidade com um toque especial para cada ambiente.</p>
+                    <div class="diferenciais">
+                        <div class="diferencial">
+                            <i class="fas fa-truck"></i>
+                            <span>Entrega em todo o Brasil</span>
+                        </div>
+                        <div class="diferencial">
+                            <i class="fas fa-award"></i>
+                            <span>Qualidade garantida</span>
+                        </div>
+                        <div class="diferencial">
+                            <i class="fas fa-heart"></i>
+                            <span>Atendimento especial</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="sobre-visual">
+                    <div class="sobre-img-placeholder">
+                        <i class="fas fa-couch"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2 class="section-title">Fale conosco</h2>
+            <div class="contato-content">
+                <div class="contato-info">
+                    <div class="contato-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Telefone</h3>
+                            <p>(61) 99999-9999</p>
+                        </div>
+                    </div>
+                    <div class="contato-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>E-mail</h3>
+                            <p>contato@missenxovais.com.br</p>
+                        </div>
+                    </div>
+                    <div class="contato-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Endereço</h3>
+                            <p>Brasília, DF — Brasil</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contato-form" onsubmit="return enviarContato(event)">
+                    <input type="text" placeholder="Seu nome" required>
+                    <input type="email" placeholder="Seu e-mail" required>
+                    <textarea placeholder="Sua mensagem" rows="4" required></textarea>
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrinho lateral -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Carrinho</h3>
+            <button class="close-cart" onclick="toggleCart()" aria-label="Fechar">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total: R$ <span id="cartTotal">0,00</span></strong>
+            </div>
+            <button class="checkout-btn" onclick="checkout()">Finalizar compra</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <span class="logo-text">Miss Enxovais</span>
+                    <p>Cama, mesa e banho com qualidade e estilo para sua casa.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Links</h3>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#categorias">Categorias</a></li>
+                        <li><a href="#produtos">Produtos</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Redes sociais</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Miss Enxovais. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
